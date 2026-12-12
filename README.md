@@ -12,9 +12,9 @@
 ### Languages/Libraries
 
 ![HTML](https://img.shields.io/badge/HTML-161b22?style=for-the-badge&logo=html5&logoColor=E34F26)
-![CSS]([ADD_HTTPS]img.shields.io/badge/CSS-161b22?style=for-the-badge&logo=css3&logoColor=1572B6)
-![JavaScript]([ADD_HTTPS]img.shields.io/badge/JAVASCRIPT-161b22?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![TypeScript]([ADD_HTTPS]img.shields.io/badge/TYPESCRIPT-161b22?style=for-the-badge&logo=typescript&logoColor=3178C6)
+![CSS](https://img.shields.io/badge/CSS-161b22?style=for-the-badge&logo=css3&logoColor=1572B6)
+![JavaScript](https://img.shields.io/badge/JAVASCRIPT-161b22?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![TypeScript](https://img.shields.io/badge/TYPESCRIPT-161b22?style=for-the-badge&logo=typescript&logoColor=3178C6)
 ![Java]([ADD_HTTPS]img.shields.io/badge/JAVA-161b22?style=for-the-badge&logo=openjdk&logoColor=ED8B00)
 ![R]([ADD_HTTPS]img.shields.io/badge/R-161b22?style=for-the-badge&logo=r&logoColor=276DC3)
 ![Python]([ADD_HTTPS]img.shields.io/badge/PYTHON-161b22?style=for-the-badge&logo=python&logoColor=3776AB)
@@ -34,7 +34,7 @@
 
 ### Tools
 
-![Git]([ADD_HTTPS]img.shields.io/badge/GIT-161b22?style=for-the-badge&logo=git&logoColor=F05032)
+![Git](https://img.shields.io/badge/GIT-161b22?style=for-the-badge&logo=git&logoColor=F05032)
 ![VS Code]([ADD_HTTPS]img.shields.io/badge/VS%20CODE-161b22?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC)
 ![Android Studio]([ADD_HTTPS]img.shields.io/badge/ANDROID%20STUDIO-161b22?style=for-the-badge&logo=androidstudio&logoColor=3DDC84)
 ![Jupyter]([ADD_HTTPS]img.shields.io/badge/JUPYTER-161b22?style=for-the-badge&logo=jupyter&logoColor=F37626)
