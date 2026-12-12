@@ -3,12 +3,7 @@
   <img src="https://vercel.app" alt="Nésrine H - Software Developer" />
 </div>
 
-<br/>
 
-[![Portfolio](https://shields.io)](https://your-portfolio-link.com)
-[![Resume](https://shields.io)](https://your-resume-link.com)
-
-<br/>
 
 - 🇨🇦 A software developer based in Sétif Algeria.
 - 🌐 machine learning and Flutter apps is my area of expertise.
