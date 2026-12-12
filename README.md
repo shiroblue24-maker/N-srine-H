@@ -1,6 +1,6 @@
 <!-- Header Banner -->
 <div align="left">
-  <img src="./header.svg?v=2" alt="Nésrine H - Software Developer" />
+  <img src="header.svg?v=2" alt="Nésrine H - Software Developer" />
 </div>
 
 
