@@ -1,5 +1,5 @@
 <div align="left">
-  <img src="header.svg" alt="Nésrine H - Software Developer" />
+  <img src="header.svg?v=3" alt="Nésrine H - Software Developer" />
 </div>
 
 <br/>
@@ -31,6 +31,7 @@
 ![PyTorch](https://shields.io)
 ![Scikit-learn](https://shields.io)
 ![Flutter](https://shields.io)
+
 ### Tools
 
 ![Git](https://shields.io)
@@ -48,5 +49,3 @@
 [![Portfolio](https://shields.io)](https://behance.net)
 [![Instagram](https://shields.io)](https://instagram.com)
 [![Email](https://shields.io)](mailto:your.email@example.com)
-
-
