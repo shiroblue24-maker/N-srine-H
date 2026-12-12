@@ -11,7 +11,7 @@
 
 ### Languages/Libraries
 
-![HTML](https://:img.shields.io/badge/HTML-161b22?style=for-the-badge&logo=html5&logoColor=E34F26)
+![HTML](https://img.shields.io/badge/HTML-161b22?style=for-the-badge&logo=html5&logoColor=E34F26)
 ![CSS]([ADD_HTTPS]img.shields.io/badge/CSS-161b22?style=for-the-badge&logo=css3&logoColor=1572B6)
 ![JavaScript]([ADD_HTTPS]img.shields.io/badge/JAVASCRIPT-161b22?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
 ![TypeScript]([ADD_HTTPS]img.shields.io/badge/TYPESCRIPT-161b22?style=for-the-badge&logo=typescript&logoColor=3178C6)
