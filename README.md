@@ -1,16 +1,13 @@
-<!-- Header Banner -->
 <div align="left">
-  <img src="header.svg?v=2" alt="Nésrine H - Software Developer" />
+  <img src="header.svg" alt="Nésrine H - Software Developer" />
 </div>
 
+<br/>
 
-
-
-
-- 🇨🇦 A software developer based in Sétif Algeria.
-- 🌐 machine learning and Flutter apps is my area of expertise.
-- 💼 graphic designer and an artist .
-- 💻 In love with game developping software and working on open source projects.
+- 🇩🇿 A software developer based in Sétif, Algeria.
+- 🌐 Machine learning and Flutter apps is my area of expertise.
+- 💼 Graphic designer and an artist.
+- 💻 In love with game developing software and working on open source projects.
 
 ### Languages/Libraries
 
@@ -28,19 +25,9 @@
 
 ![Node.js](https://shields.io)
 
-
 ### Frameworks
 
 ![TensorFlow](https://shields.io)
 ![PyTorch](https://shields.io)
 ![Scikit-learn](https://shields.io)
 ![Flutter](https://shields.io)
-
-### Tools
-
-![Docker](https://shields.io)
-![Figma](https://shields.io)
-
-### Get in touch
-[![LinkedIn](https://shields.io)](https://linkedin.com)
-[![Twitter](https://shields.io)](https://x.com)
