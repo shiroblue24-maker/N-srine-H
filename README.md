@@ -1,5 +1,5 @@
 <div align="left">
-  <img src="header.svg?v=3" alt="Nésrine H - Software Developer" />
+  <img src="header.svg?v=4" alt="Nésrine H - Software Developer" />
 </div>
 
 <br/>
