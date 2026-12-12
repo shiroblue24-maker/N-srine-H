@@ -31,3 +31,22 @@
 ![PyTorch](https://shields.io)
 ![Scikit-learn](https://shields.io)
 ![Flutter](https://shields.io)
+### Tools
+
+![Git](https://shields.io)
+![VS Code](https://shields.io)
+![Android Studio](https://shields.io)
+![Jupyter](https://shields.io)
+![Figma](https://shields.io)
+![Adobe Illustrator](https://shields.io)
+![Blender](https://shields.io)
+![Unity](https://shields.io)
+
+### Get in touch
+
+[![LinkedIn](https://shields.io)](https://linkedin.com)
+[![Portfolio](https://shields.io)](https://behance.net)
+[![Instagram](https://shields.io)](https://instagram.com)
+[![Email](https://shields.io)](mailto:your.email@example.com)
+
+
